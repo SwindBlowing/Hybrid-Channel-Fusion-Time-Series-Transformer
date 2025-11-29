@@ -1,0 +1,226 @@
+Args in experiment:
+Namespace(random_seed=2021, is_training=1, model_id='national_illness_104_24', model='PatchTST_Hybrid', data='custom', root_path='./dataset/', data_path='national_illness.csv', features='M', target='OT', freq='h', checkpoints='./checkpoints/', seq_len=104, label_len=48, pred_len=24, fc_dropout=0.3, head_dropout=0.0, patch_len=24, stride=2, padding_patch='end', revin=1, affine=0, subtract_last=0, decomposition=0, kernel_size=25, individual=0, n_cc_layers=2, freeze_ci_layers=0, embed_type=0, enc_in=7, dec_in=7, c_out=7, d_model=16, n_heads=4, e_layers=3, d_layers=1, d_ff=128, moving_avg=25, factor=1, distil=True, dropout=0.3, embed='timeF', activation='gelu', output_attention=False, do_predict=False, num_workers=10, itr=1, train_epochs=100, batch_size=16, patience=20, learning_rate=0.0025, des='Hybrid_2CC', loss='mse', lradj='constant', pct_start=0.2, use_amp=False, use_gpu=True, gpu=0, use_multi_gpu=True, devices='0,1,2,3', test_flop=False, dvices='0,1,2,3', device_ids=[0, 1, 2, 3])
+Use GPU: cuda:0
+>>>>>>>start training : national_illness_104_24_PatchTST_Hybrid_custom_ftM_sl104_ll48_pl24_dm16_nh4_el3_dl1_df128_fc1_ebtimeF_dtTrue_Hybrid_2CC_0>>>>>>>>>>>>>>>>>>>>>>>>>>
+train 549
+val 74
+test 170
+Epoch: 1 cost time: 14.151737451553345
+Epoch: 1, Steps: 34 | Train Loss: 0.9428651 Vali Loss: 0.4301324 Test Loss: 2.9036220
+Validation loss decreased (inf --> 0.430132).  Saving model ...
+Updating learning rate to 0.0025
+Epoch: 2 cost time: 5.334510087966919
+Epoch: 2, Steps: 34 | Train Loss: 0.7904072 Vali Loss: 0.3453484 Test Loss: 1.7927265
+Validation loss decreased (0.430132 --> 0.345348).  Saving model ...
+Updating learning rate to 0.0025
+Epoch: 3 cost time: 5.867581367492676
+Epoch: 3, Steps: 34 | Train Loss: 0.5718757 Vali Loss: 0.2711058 Test Loss: 2.0271211
+Validation loss decreased (0.345348 --> 0.271106).  Saving model ...
+Updating learning rate to 0.0025
+Epoch: 4 cost time: 5.330216884613037
+Epoch: 4, Steps: 34 | Train Loss: 0.4728598 Vali Loss: 0.2762566 Test Loss: 2.0120573
+EarlyStopping counter: 1 out of 20
+Updating learning rate to 0.0025
+Epoch: 5 cost time: 5.411832809448242
+Epoch: 5, Steps: 34 | Train Loss: 0.4263596 Vali Loss: 0.3264111 Test Loss: 2.1799002
+EarlyStopping counter: 2 out of 20
+Updating learning rate to 0.0025
+Epoch: 6 cost time: 5.171428203582764
+Epoch: 6, Steps: 34 | Train Loss: 0.3819611 Vali Loss: 0.4243800 Test Loss: 2.6291927
+EarlyStopping counter: 3 out of 20
+Updating learning rate to 0.0025
+Epoch: 7 cost time: 5.385242223739624
+Epoch: 7, Steps: 34 | Train Loss: 0.3720885 Vali Loss: 0.3006398 Test Loss: 2.1296125
+EarlyStopping counter: 4 out of 20
+Updating learning rate to 0.0025
+Epoch: 8 cost time: 4.934119939804077
+Epoch: 8, Steps: 34 | Train Loss: 0.3376384 Vali Loss: 0.2777224 Test Loss: 2.2553497
+EarlyStopping counter: 5 out of 20
+Updating learning rate to 0.0025
+Epoch: 9 cost time: 5.086863040924072
+Epoch: 9, Steps: 34 | Train Loss: 0.3220891 Vali Loss: 0.2748894 Test Loss: 2.2324778
+EarlyStopping counter: 6 out of 20
+Updating learning rate to 0.0025
+Epoch: 10 cost time: 5.247936487197876
+Epoch: 10, Steps: 34 | Train Loss: 0.3009474 Vali Loss: 0.2534493 Test Loss: 2.1179119
+Validation loss decreased (0.271106 --> 0.253449).  Saving model ...
+Updating learning rate to 0.0025
+Epoch: 11 cost time: 5.398940324783325
+Epoch: 11, Steps: 34 | Train Loss: 0.2695364 Vali Loss: 0.2532407 Test Loss: 2.0328776
+Validation loss decreased (0.253449 --> 0.253241).  Saving model ...
+Updating learning rate to 0.0025
+Epoch: 12 cost time: 5.316021203994751
+Epoch: 12, Steps: 34 | Train Loss: 0.2535540 Vali Loss: 0.2728409 Test Loss: 1.8070437
+EarlyStopping counter: 1 out of 20
+Updating learning rate to 0.0025
+Epoch: 13 cost time: 5.485900640487671
+Epoch: 13, Steps: 34 | Train Loss: 0.2494078 Vali Loss: 0.2871081 Test Loss: 2.1031100
+EarlyStopping counter: 2 out of 20
+Updating learning rate to 0.0025
+Epoch: 14 cost time: 5.379173040390015
+Epoch: 14, Steps: 34 | Train Loss: 0.2389597 Vali Loss: 0.2475734 Test Loss: 1.6998423
+Validation loss decreased (0.253241 --> 0.247573).  Saving model ...
+Updating learning rate to 0.0025
+Epoch: 15 cost time: 5.520885705947876
+Epoch: 15, Steps: 34 | Train Loss: 0.2273764 Vali Loss: 0.2852132 Test Loss: 1.8704533
+EarlyStopping counter: 1 out of 20
+Updating learning rate to 0.0025
+Epoch: 16 cost time: 5.9063849449157715
+Epoch: 16, Steps: 34 | Train Loss: 0.2082306 Vali Loss: 0.3136612 Test Loss: 1.8569504
+EarlyStopping counter: 2 out of 20
+Updating learning rate to 0.0025
+Epoch: 17 cost time: 6.182267665863037
+Epoch: 17, Steps: 34 | Train Loss: 0.1971787 Vali Loss: 0.3088727 Test Loss: 1.6580389
+EarlyStopping counter: 3 out of 20
+Updating learning rate to 0.0025
+Epoch: 18 cost time: 6.350993871688843
+Epoch: 18, Steps: 34 | Train Loss: 0.2003985 Vali Loss: 0.3192974 Test Loss: 1.9177677
+EarlyStopping counter: 4 out of 20
+Updating learning rate to 0.0025
+Epoch: 19 cost time: 5.7592034339904785
+Epoch: 19, Steps: 34 | Train Loss: 0.1853509 Vali Loss: 0.2661599 Test Loss: 1.7109983
+EarlyStopping counter: 5 out of 20
+Updating learning rate to 0.0025
+Epoch: 20 cost time: 5.392034530639648
+Epoch: 20, Steps: 34 | Train Loss: 0.1866895 Vali Loss: 0.2775690 Test Loss: 2.0014019
+EarlyStopping counter: 6 out of 20
+Updating learning rate to 0.0025
+Epoch: 21 cost time: 5.7134644985198975
+Epoch: 21, Steps: 34 | Train Loss: 0.1816717 Vali Loss: 0.3199949 Test Loss: 1.7412520
+EarlyStopping counter: 7 out of 20
+Updating learning rate to 0.0025
+Epoch: 22 cost time: 5.487523555755615
+Epoch: 22, Steps: 34 | Train Loss: 0.1768579 Vali Loss: 0.2912980 Test Loss: 1.5527297
+EarlyStopping counter: 8 out of 20
+Updating learning rate to 0.0025
+Epoch: 23 cost time: 5.273881196975708
+Epoch: 23, Steps: 34 | Train Loss: 0.1768386 Vali Loss: 0.2458676 Test Loss: 1.4190443
+Validation loss decreased (0.247573 --> 0.245868).  Saving model ...
+Updating learning rate to 0.0025
+Epoch: 24 cost time: 5.782987356185913
+Epoch: 24, Steps: 34 | Train Loss: 0.1750396 Vali Loss: 0.2838884 Test Loss: 1.9367699
+EarlyStopping counter: 1 out of 20
+Updating learning rate to 0.0025
+Epoch: 25 cost time: 5.570627689361572
+Epoch: 25, Steps: 34 | Train Loss: 0.1711552 Vali Loss: 0.3074405 Test Loss: 1.7761061
+EarlyStopping counter: 2 out of 20
+Updating learning rate to 0.0025
+Epoch: 26 cost time: 6.082870244979858
+Epoch: 26, Steps: 34 | Train Loss: 0.1670227 Vali Loss: 0.2674009 Test Loss: 1.4694665
+EarlyStopping counter: 3 out of 20
+Updating learning rate to 0.0025
+Epoch: 27 cost time: 5.347225189208984
+Epoch: 27, Steps: 34 | Train Loss: 0.1560416 Vali Loss: 0.2836250 Test Loss: 1.8419431
+EarlyStopping counter: 4 out of 20
+Updating learning rate to 0.0025
+Epoch: 28 cost time: 5.8431501388549805
+Epoch: 28, Steps: 34 | Train Loss: 0.1496591 Vali Loss: 0.2907852 Test Loss: 1.5158922
+EarlyStopping counter: 5 out of 20
+Updating learning rate to 0.0025
+Epoch: 29 cost time: 5.484911680221558
+Epoch: 29, Steps: 34 | Train Loss: 0.1564021 Vali Loss: 0.3177429 Test Loss: 1.8909478
+EarlyStopping counter: 6 out of 20
+Updating learning rate to 0.0025
+Epoch: 30 cost time: 5.344964027404785
+Epoch: 30, Steps: 34 | Train Loss: 0.1561928 Vali Loss: 0.3005292 Test Loss: 1.9451953
+EarlyStopping counter: 7 out of 20
+Updating learning rate to 0.0025
+Epoch: 31 cost time: 5.244545221328735
+Epoch: 31, Steps: 34 | Train Loss: 0.1579016 Vali Loss: 0.2867780 Test Loss: 1.6868507
+EarlyStopping counter: 8 out of 20
+Updating learning rate to 0.0025
+Epoch: 32 cost time: 5.676248788833618
+Epoch: 32, Steps: 34 | Train Loss: 0.1453641 Vali Loss: 0.2679489 Test Loss: 1.6229516
+EarlyStopping counter: 9 out of 20
+Updating learning rate to 0.0025
+Epoch: 33 cost time: 5.699982643127441
+Epoch: 33, Steps: 34 | Train Loss: 0.1489494 Vali Loss: 0.2762835 Test Loss: 1.3410312
+EarlyStopping counter: 10 out of 20
+Updating learning rate to 0.0025
+Epoch: 34 cost time: 5.229501008987427
+Epoch: 34, Steps: 34 | Train Loss: 0.1463520 Vali Loss: 0.2352337 Test Loss: 1.6458912
+Validation loss decreased (0.245868 --> 0.235234).  Saving model ...
+Updating learning rate to 0.0025
+Epoch: 35 cost time: 5.427402019500732
+Epoch: 35, Steps: 34 | Train Loss: 0.1350071 Vali Loss: 0.3428571 Test Loss: 1.5925974
+EarlyStopping counter: 1 out of 20
+Updating learning rate to 0.0025
+Epoch: 36 cost time: 5.381430625915527
+Epoch: 36, Steps: 34 | Train Loss: 0.1378048 Vali Loss: 0.3063993 Test Loss: 1.5212528
+EarlyStopping counter: 2 out of 20
+Updating learning rate to 0.0025
+Epoch: 37 cost time: 5.1641435623168945
+Epoch: 37, Steps: 34 | Train Loss: 0.1293627 Vali Loss: 0.3064148 Test Loss: 1.4956827
+EarlyStopping counter: 3 out of 20
+Updating learning rate to 0.0025
+Epoch: 38 cost time: 5.896283864974976
+Epoch: 38, Steps: 34 | Train Loss: 0.1336451 Vali Loss: 0.3357707 Test Loss: 1.4332536
+EarlyStopping counter: 4 out of 20
+Updating learning rate to 0.0025
+Epoch: 39 cost time: 5.90755033493042
+Epoch: 39, Steps: 34 | Train Loss: 0.1332385 Vali Loss: 0.3971182 Test Loss: 1.2480399
+EarlyStopping counter: 5 out of 20
+Updating learning rate to 0.0025
+Epoch: 40 cost time: 5.4039306640625
+Epoch: 40, Steps: 34 | Train Loss: 0.1245059 Vali Loss: 0.3617265 Test Loss: 1.6369999
+EarlyStopping counter: 6 out of 20
+Updating learning rate to 0.0025
+Epoch: 41 cost time: 5.782114267349243
+Epoch: 41, Steps: 34 | Train Loss: 0.1260338 Vali Loss: 0.3140127 Test Loss: 1.3765225
+EarlyStopping counter: 7 out of 20
+Updating learning rate to 0.0025
+Epoch: 42 cost time: 6.083626747131348
+Epoch: 42, Steps: 34 | Train Loss: 0.1212205 Vali Loss: 0.3576605 Test Loss: 1.3785966
+EarlyStopping counter: 8 out of 20
+Updating learning rate to 0.0025
+Epoch: 43 cost time: 5.574316740036011
+Epoch: 43, Steps: 34 | Train Loss: 0.1214647 Vali Loss: 0.4712031 Test Loss: 1.2793486
+EarlyStopping counter: 9 out of 20
+Updating learning rate to 0.0025
+Epoch: 44 cost time: 5.6630682945251465
+Epoch: 44, Steps: 34 | Train Loss: 0.1314011 Vali Loss: 0.4051440 Test Loss: 1.4311968
+EarlyStopping counter: 10 out of 20
+Updating learning rate to 0.0025
+Epoch: 45 cost time: 5.464359521865845
+Epoch: 45, Steps: 34 | Train Loss: 0.1261964 Vali Loss: 0.3230446 Test Loss: 1.2950656
+EarlyStopping counter: 11 out of 20
+Updating learning rate to 0.0025
+Epoch: 46 cost time: 5.633047103881836
+Epoch: 46, Steps: 34 | Train Loss: 0.1266298 Vali Loss: 0.3439445 Test Loss: 1.5206821
+EarlyStopping counter: 12 out of 20
+Updating learning rate to 0.0025
+Epoch: 47 cost time: 5.264040946960449
+Epoch: 47, Steps: 34 | Train Loss: 0.1189644 Vali Loss: 0.3395195 Test Loss: 1.3028211
+EarlyStopping counter: 13 out of 20
+Updating learning rate to 0.0025
+Epoch: 48 cost time: 6.170487403869629
+Epoch: 48, Steps: 34 | Train Loss: 0.1235545 Vali Loss: 0.3257525 Test Loss: 1.4379833
+EarlyStopping counter: 14 out of 20
+Updating learning rate to 0.0025
+Epoch: 49 cost time: 5.884902477264404
+Epoch: 49, Steps: 34 | Train Loss: 0.1158175 Vali Loss: 0.4175101 Test Loss: 1.3776857
+EarlyStopping counter: 15 out of 20
+Updating learning rate to 0.0025
+Epoch: 50 cost time: 5.672954320907593
+Epoch: 50, Steps: 34 | Train Loss: 0.1215386 Vali Loss: 0.4284884 Test Loss: 1.4367260
+EarlyStopping counter: 16 out of 20
+Updating learning rate to 0.0025
+Epoch: 51 cost time: 6.122164487838745
+Epoch: 51, Steps: 34 | Train Loss: 0.1193404 Vali Loss: 0.4343866 Test Loss: 1.2726299
+EarlyStopping counter: 17 out of 20
+Updating learning rate to 0.0025
+Epoch: 52 cost time: 5.274702548980713
+Epoch: 52, Steps: 34 | Train Loss: 0.1191697 Vali Loss: 0.4617839 Test Loss: 1.3841807
+EarlyStopping counter: 18 out of 20
+Updating learning rate to 0.0025
+Epoch: 53 cost time: 5.6300482749938965
+Epoch: 53, Steps: 34 | Train Loss: 0.1185116 Vali Loss: 0.4267861 Test Loss: 1.7173070
+EarlyStopping counter: 19 out of 20
+Updating learning rate to 0.0025
+Epoch: 54 cost time: 5.300870418548584
+Epoch: 54, Steps: 34 | Train Loss: 0.1311477 Vali Loss: 0.3586403 Test Loss: 1.2406634
+EarlyStopping counter: 20 out of 20
+Early stopping
+>>>>>>>testing : national_illness_104_24_PatchTST_Hybrid_custom_ftM_sl104_ll48_pl24_dm16_nh4_el3_dl1_df128_fc1_ebtimeF_dtTrue_Hybrid_2CC_0<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<
+test 170
+mse:1.6458911895751953, mae:0.8310008645057678, rse:0.6191166639328003
